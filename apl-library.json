@@ -1,0 +1,20 @@
+{
+  "name": "google_play_scraper",
+  "package": "google-play-scraper",
+  "version": "1.0.0",
+  "title": "مكتبة google_play_scraper — مكتبة google_play_scraper للغة APL للغة APL",
+  "description": "مكتبة google_play_scraper للغة APL. كلمات عربية للغة APL تلف حزمة google_play_scraper.",
+  "entry": "google_play_scraper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-play-scraper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "google_play_scraper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-google_play_scraper"
+}
